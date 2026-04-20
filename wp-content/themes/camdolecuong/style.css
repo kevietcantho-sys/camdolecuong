@@ -1,0 +1,81 @@
+/*
+Theme Name: CamDoLeCuong
+Theme URI:
+Author: LiemLe<le.buu.liem@gmail.com>
+Author URI:
+Description: Specific theme for website camdolecuong.vn
+Requires at least: 6.7
+Tested up to: 6.8
+Requires PHP: 7.4
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: camdolecuong
+Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, style-variations, accessibility-ready, blog, portfolio, news
+*/
+body {
+	font-family: "Montserrat", Sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, blockquote, caption, figcaption, p {
+	text-wrap: pretty;
+}
+
+img {
+	max-width: 100%;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+	font-size: inherit;
+}
+
+.has-global-padding {
+	padding-left: 0 !important;
+	padding-right: 0 !important;
+	padding-top: 0 !important;
+	padding-bottom: 0 !important;
+}
+
+.main-nav ul {
+	list-style: none;
+	padding: 0;
+}
+
+.menu-wrapper {
+	position: relative;
+	display: inline-block;
+}
+
+.menu-wrapper:hover .submenu {
+	opacity: 1;
+	visibility: visible;
+	pointer-events: auto;
+}
+
+.submenu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	width: 14rem;
+	background-color: white;
+	border-radius: 0.75rem;
+	box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	transition: opacity 0.2s ease, visibility 0.2s ease;
+	z-index: 50;
+}
+
+.submenu > .menu-wrapper {
+	display: block;
+}
+
+.woocommerce #content div.product div.summary,
+.woocommerce div.product div.summary,
+.woocommerce-page #content div.product div.summary,
+.woocommerce-page div.product div.summary {
+	float: none;
+}
